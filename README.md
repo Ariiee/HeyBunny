@@ -66,7 +66,7 @@ The project implements the core mechanisms described in the supplied research pa
 | Normal storefront | [http://127.0.0.1:5173/#top](http://127.0.0.1:5173/#top) |
 | 3D Exhibition | [http://127.0.0.1:5173/#exhibition](http://127.0.0.1:5173/#exhibition) |
 | Admin research console | [http://127.0.0.1:5173/#admin](http://127.0.0.1:5173/#admin) |
-| GitHub repository | [Ariiee/HyBunny](https://github.com/Ariiee/HyBunny) |
+| GitHub repository | [Ariiee/HeyBunny](https://github.com/Ariiee/HeyBunny) |
 | Step-by-step PDF guide | [Project walkthrough PDF](output/pdf/HeyBunny_Step_by_Step_Project_Guide.pdf) |
 | Detailed technical report | [AdaptiveFT validation report](output/pdf/HeyBunny_AdaptiveFT_Validation_Report.pdf) |
 | Recorded test data | [Validation evidence JSON](output/pdf/HeyBunny_validation_evidence.json) |
@@ -99,8 +99,8 @@ Install Git, Java 21 or newer, Maven, Node.js 22 LTS or newer with npm, and Pyth
 Open a terminal where you want to save the project.
 
 ```sh
-git clone "https://github.com/Ariiee/HyBunny.git"
-cd HyBunny
+git clone "https://github.com/Ariiee/HeyBunny.git"
+cd HeyBunny
 ```
 
 If you already have the project files, open a terminal in the directory containing `pom.xml`, `frontend` and `scripts`. Check the installed tools.
