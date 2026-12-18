@@ -98,7 +98,7 @@ Install Git, Java 21 or newer, Maven, Node.js 22 LTS or newer with npm, and Pyth
 Open a terminal where you want to save the project and replace `<REPOSITORY_URL>` with the GitHub repository link once it is published.
 
 ```sh
-git clone "<REPOSITORY_URL>" HeyBunny
+git clone "https://github.com/Ariiee/HyBunny.git" HeyBunny
 cd HeyBunny
 ```
 
